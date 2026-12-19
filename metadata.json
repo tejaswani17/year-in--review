@@ -1,0 +1,6 @@
+{
+  "name": "Year in Review Analyst",
+  "description": "An evidence-based year-in-review assistant that turns personal or team journals, calendars, and CSV logs into honest insights, a realistic next-year plan, and a privacy-checked shareable story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
